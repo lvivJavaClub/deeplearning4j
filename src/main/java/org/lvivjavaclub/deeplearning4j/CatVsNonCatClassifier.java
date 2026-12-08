@@ -52,7 +52,7 @@ public class CatVsNonCatClassifier {
 
         System.out.println(network.evaluate(testIterator).stats());
 
-        ModelSerializer.writeModel(network, new File("src/main/resources/model/cat_model.zip"), true);
+        ModelSerializer.writeModel(network, new File("src/main/resources/models/cat_model.zip"), true);
     }
 }
 
