@@ -1,5 +1,6 @@
 package org.lvivjavaclub.deeplearning4j;
 
+import org.apache.commons.math3.util.Precision;
 import org.deeplearning4j.nn.api.OptimizationAlgorithm;
 import org.deeplearning4j.nn.conf.MultiLayerConfiguration;
 import org.deeplearning4j.nn.conf.NeuralNetConfiguration;

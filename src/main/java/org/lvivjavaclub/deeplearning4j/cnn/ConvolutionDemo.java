@@ -18,8 +18,6 @@ public class ConvolutionDemo {
             {-1, 0, 1}
     };
 
-
-    // Horizontal edge detection
     public static final double[][] KERNEL_HORIZONTAL = {
             {-1, -1, -1},
             { 0,  0,  0},
@@ -80,7 +78,7 @@ public class ConvolutionDemo {
     public static void main(String[] args) {
 
         double[][] result = convolve(
-                IMAGE, KERNEL_VERTICAL, 1, 0
+                IMAGE, KERNEL_HORIZONTAL, 1, 0
         );
 
         print(result);
